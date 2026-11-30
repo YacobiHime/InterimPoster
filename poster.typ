@@ -136,7 +136,7 @@
       align: horizon + center,
       inset: 8pt,
       table.header([パート], [分離], [書き起こし]),
-      [唄], [声の分離\ (BS-RoFormer系 @lu2023bsroformer @wang2023melroformer)], [旋律 (MIDI) @bittner2022basicpitch],
+      [唄], [声の分離\ (BS-RoFormer系)], [旋律 (MIDI)],
       [掛け声], [声を唄と短い発声に分割], [発声の時刻],
       [笛], [木管モデルで分離], [旋律 ➜ 篠笛の数字譜],
       [太鼓], table.cell(rowspan: 2)[打楽器を分離し，\ 太鼓と金属音に分割], [打点・打ち方（面・縁）],
@@ -148,7 +148,7 @@
 
   - 段階的な分離：「残り」から次のパートを順に取り出す方式
   - 取りこぼしの確認：全パートの和と原音の誤差が −60 dB 以下
-  - 拍・小節：beat_this @foscarin2024beatthis で算出．結果は保存会が修正できる下書き
+  - 拍・小節：beat_thisで算出．結果は保存会が修正できる下書き
 
   *現状*
   - 二子鬼剣舞の録音で6パート分離・打点抽出・Web再生を確認
@@ -214,8 +214,8 @@
 ]
 
 #let ref_section = section_box("参考文献", 100%, 1fr)[
-  #set text(13.5pt)
-  #set par(leading: 0.35em, spacing: 0.32em)
+  #set text(18pt, lang: "en")
+  #set par(leading: 0.5em, spacing: 0.6em)
   #bibliography("ref.bib", title: none, style: "ieee")
 ]
 
